@@ -142,6 +142,13 @@
       "bytes": 106573,
       "keccak256": "0x8c1f5184cecd29555bdcca35931cd6d95c2e5a83a308b5220e313304e7e539fa",
       "label": "nav-2026-W47"
+    },
+    {
+      "week": "2026-W48",
+      "file": "proof-2026-W48.json",
+      "bytes": 106941,
+      "keccak256": "0x042c01cd175376270aacd4a0976fe5727691bfa55ca1ea96a790e3a073a6b709",
+      "label": "nav-2026-W48"
     }
   ]
 }
